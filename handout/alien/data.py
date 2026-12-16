@@ -24,7 +24,7 @@ def find_codon_length(lines: list[str]) -> int:
     same length (at most 10 letters), that the codons in use are at most a tenth of all the strings of that length
     that the alphabet allows, and that the corpus holds at least a few thousand codons."""
     len_sequence = len(lines[0])
-    alphabet_len = 5 
+    alphabet_len = len(set("".join(lines)))
     for i in range(1,11):
         seen = set()
 
